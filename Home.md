@@ -1,4 +1,20 @@
-InexRef.EventSourcing
-A simple reference implementation of Event Sourcing for educational purposes.
+# InexRef.EventSourcing
 
-This is not intended as a production implementation.
+#### A C# Event Sourcing reference implementation
+
+
+
+InexRef.EventSourcing is a simple reference implementation of Event Sourcing for educational purposes.
+
+**It is not intended as a production implementation.**
+
+
+
+
+
+
+
+
+
+
+
